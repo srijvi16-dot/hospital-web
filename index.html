@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SkyCare Hospital & Healthcare Center - sample multidisciplinary hospital website for Bangladesh.">
+  <title>SkyCare Hospital & Healthcare Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="loader" id="loader"><div class="loader-logo"><i class="fa-solid fa-heart-pulse"></i><span>SkyCare</span></div></div>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="header" id="top">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="SkyCare home">
+        <span class="brand-icon"><i class="fa-solid fa-cross"></i></span>
+        <span><strong>SkyCare</strong><small data-i18n="brandTag">Hospital & Healthcare</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      <div class="nav-menu" id="nav-menu">
+        <a class="active" href="#home" data-i18n="home">Home</a>
+        <a href="#about" data-i18n="about">About Us</a>
+        <a href="#departments" data-i18n="departments">Departments</a>
+        <a href="#doctors" data-i18n="doctors">Doctors</a>
+        <a href="#services" data-i18n="services">Services</a>
+        <a href="#appointment" data-i18n="appointment">Appointment</a>
+        <a href="#contact" data-i18n="contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-button theme-toggle" type="button" aria-label="Switch theme"><i class="fa-solid fa-moon"></i></button>
+        <button class="lang-toggle" type="button" aria-label="Switch language"><span>EN</span><i class="fa-solid fa-chevron-down"></i></button>
+        <a class="btn btn-primary nav-cta" href="#appointment" data-i18n="bookAppointment">Book Appointment</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="hero-shape shape-one"></div><div class="hero-shape shape-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span></span><b data-i18n="eyebrow">Trusted healthcare in Bangladesh</b></div>
+          <h1 data-i18n="heroTitle">Your Health, <em>Our Priority.</em></h1>
+          <p data-i18n="heroText">Compassionate multidisciplinary care, advanced medical technology, and experienced professionals supporting every step of your health journey.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#appointment"><i class="fa-regular fa-calendar-check"></i><span data-i18n="bookAppointment">Book an Appointment</span></a>
+            <a class="btn btn-secondary" href="#doctors"><i class="fa-solid fa-user-doctor"></i><span data-i18n="exploreDoctors">Explore Our Doctors</span></a>
+          </div>
+          <div class="hero-trust"><span><i class="fa-solid fa-shield-heart"></i></span><p><strong data-i18n="trustedBy">Trusted by families</strong><small data-i18n="careStandards">Modern care standards</small></p></div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="hero-orbit"></div>
+          <div class="hero-image"><img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Doctors at a modern hospital"></div>
+          <div class="float-card float-one"><i class="fa-solid fa-user-doctor"></i><div><strong data-i18n="experiencedDoctors">Experienced Doctors</strong><small data-i18n="dedicatedTeam">Dedicated team</small></div></div>
+          <div class="float-card float-two"><i class="fa-solid fa-truck-medical"></i><div><strong data-i18n="emergencyServices">Emergency Services</strong><small data-i18n="rapidResponse">Rapid response</small></div></div>
+          <div class="float-card float-three"><i class="fa-solid fa-microchip"></i><div><strong data-i18n="advancedTechnology">Advanced Technology</strong><small data-i18n="modernCare">Modern care</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" id="stats">
+      <div class="container stats-grid">
+        <article><i class="fa-solid fa-user-doctor"></i><strong class="counter" data-count="50">50+</strong><span data-i18n="experiencedDoctorsCount">Experienced Doctors</span></article>
+        <article><i class="fa-solid fa-hospital"></i><strong class="counter" data-count="20">20+</strong><span data-i18n="medicalDepartmentsCount">Medical Departments</span></article>
+        <article><i class="fa-solid fa-heart-circle-check"></i><strong class="counter" data-count="15000">15,000+</strong><span data-i18n="happyPatientsCount">Happy Patients</span></article>
+        <article><i class="fa-solid fa-award"></i><strong class="counter" data-count="10">10+</strong><span data-i18n="experienceCount">Years of Experience</span></article>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container two-col">
+        <div class="about-images reveal">
+          <img class="about-main" src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Hospital medical team">
+          <img class="about-small" src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&amp;fit=crop&amp;w=600&amp;q=85" alt="Modern hospital facility">
+          <div class="experience-badge"><strong>10+</strong><span data-i18n="yearsCare">Years of caring</span></div>
+        </div>
+        <div class="section-copy reveal">
+          <div class="section-kicker" data-i18n="aboutUs">About Our Hospital</div>
+          <h2 data-i18n="aboutTitle">Healthcare built around people</h2>
+          <p data-i18n="aboutText">SkyCare is a fictional, patient-centered healthcare organization concept designed to demonstrate modern hospital services, coordinated care, and accessible appointment management.</p>
+          <div class="mission-grid">
+            <article><i class="fa-solid fa-bullseye"></i><div><h3 data-i18n="mission">Our Mission</h3><p data-i18n="missionText">Deliver respectful, safe and coordinated care.</p></div></article>
+            <article><i class="fa-solid fa-eye"></i><div><h3 data-i18n="vision">Our Vision</h3><p data-i18n="visionText">Make quality healthcare easier to access.</p></div></article>
+          </div>
+          <a class="btn btn-primary" href="#services" data-i18n="learnMore">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="departments">
+      <div class="container">
+        <div class="section-heading reveal"><div><div class="section-kicker" data-i18n="specialities">Our Specialities</div><h2 data-i18n="departmentTitle">Medical Departments</h2></div><p data-i18n="departmentText">Specialist teams providing coordinated care across essential medical services.</p></div>
+        <div class="department-grid" id="department-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="doctors">
+      <div class="container">
+        <div class="section-heading reveal"><div><div class="section-kicker" data-i18n="ourDoctors">Our Medical Team</div><h2 data-i18n="expertDoctors">Meet Our Expert Doctors</h2></div></div>
+        <div class="doctor-toolbar reveal">
+          <label class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="doctor-search" type="search" data-i18n-placeholder="searchDoctors" placeholder="Search doctor name"></label>
+          <select id="department-filter" aria-label="Filter by department"></select>
+          <select id="specialization-filter" aria-label="Filter by specialization"></select>
+          <select id="doctor-sort" aria-label="Sort doctors"><option value="default" data-i18n="sortDefault">Recommended</option><option value="experience" data-i18n="sortExperience">Most experienced</option><option value="fee-low" data-i18n="sortFeeLow">Lowest fee</option></select>
+        </div>
+        <div class="doctor-grid" id="doctor-grid"></div>
+      </div>
+    </section>
+
+    <section class="appointment-section section" id="appointment">
+      <div class="container appointment-layout">
+        <div class="appointment-copy reveal"><div class="section-kicker light" data-i18n="appointment">Appointment</div><h2 data-i18n="appointmentTitle">Request an appointment</h2><p data-i18n="appointmentNote">This frontend demonstration stores data locally. It does not create a real hospital booking or send patient data to a server.</p><div class="emergency-inline"><i class="fa-solid fa-phone-volume"></i><div><small data-i18n="emergencyLine">Emergency line</small><strong>+880 9600-112233</strong></div></div></div>
+        <form class="appointment-form" id="appointment-form" novalidate>
+          <div class="form-grid">
+            <label><span data-i18n="patientName">Patient Full Name *</span><input name="patientName" required autocomplete="name" type="text"></label>
+            <label><span data-i18n="phoneNumber">Phone Number *</span><input name="phone" required autocomplete="tel" type="tel"></label>
+            <label><span data-i18n="emailAddress">Email Address *</span><input name="email" required autocomplete="email" type="email"></label>
+            <label><span data-i18n="age">Age *</span><input name="age" required min="1" max="120" type="number"></label>
+            <label><span data-i18n="gender">Gender *</span><select name="gender" required><option value="" data-i18n="selectGender">Select gender</option><option value="Female" data-i18n="female">Female</option><option value="Male" data-i18n="male">Male</option><option value="Other" data-i18n="other">Other</option></select></label>
+            <label><span data-i18n="department">Department *</span><select name="department" id="appointment-department" required></select></label>
+            <label><span data-i18n="doctor">Doctor *</span><select name="doctor" id="appointment-doctor" required></select></label>
+            <label><span data-i18n="appointmentDate">Appointment Date *</span><input name="date" id="appointment-date" required type="date"></label>
+            <label><span data-i18n="timeSlot">Available Time Slot *</span><select name="time" id="appointment-time" required></select></label>
+            <label class="full"><span data-i18n="reason">Reason for Appointment *</span><textarea name="reason" required rows="3"></textarea></label>
+            <label class="full"><span data-i18n="additionalMessage">Additional Message</span><textarea name="message" rows="3"></textarea></label>
+          </div>
+          <button class="btn btn-primary form-submit" type="submit" data-i18n="requestAppointment">Request Appointment</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container"><div class="section-heading reveal"><div><div class="section-kicker" data-i18n="healthcareServices">Healthcare Services</div><h2 data-i18n="medicalServices">Our Medical Services</h2></div></div><div class="services-grid" id="services-grid"></div></div>
+    </section>
+
+    <section class="section section-soft" id="why-us">
+      <div class="container"><div class="section-heading centered reveal"><div class="section-kicker" data-i18n="whyChoose">Why Choose Us</div><h2 data-i18n="careDifference">The SkyCare difference</h2></div><div class="why-grid" id="why-grid"></div></div>
+    </section>
+
+    <section class="section" id="testimonials">
+      <div class="container"><div class="section-heading reveal"><div><div class="section-kicker" data-i18n="patientStories">Patient Stories</div><h2 data-i18n="testimonialTitle">What Our Patients Say</h2></div><div class="slider-controls"><button class="testimonial-prev" type="button" aria-label="Previous testimonial"><i class="fa-solid fa-arrow-left"></i></button><button class="testimonial-next" type="button" aria-label="Next testimonial"><i class="fa-solid fa-arrow-right"></i></button></div></div><div class="testimonial-track" id="testimonial-track"></div></div>
+    </section>
+
+    <section class="section section-soft" id="gallery">
+      <div class="container"><div class="section-heading reveal"><div><div class="section-kicker" data-i18n="hospitalGallery">Hospital Gallery</div><h2 data-i18n="insideSkyCare">Inside SkyCare</h2></div></div><div class="gallery-grid" id="gallery-grid"></div></div>
+    </section>
+
+    <section class="section" id="blog">
+      <div class="container"><div class="section-heading reveal"><div><div class="section-kicker" data-i18n="healthJournal">Health Journal</div><h2 data-i18n="healthTips">Health Tips & Medical Insights</h2></div></div><div class="blog-grid" id="blog-grid"></div><p class="medical-disclaimer" data-i18n="medicalDisclaimer">Educational content only. It does not replace professional medical advice, diagnosis or treatment.</p></div>
+    </section>
+
+    <section class="section section-soft" id="packages">
+      <div class="container"><div class="section-heading reveal"><div><div class="section-kicker" data-i18n="checkups">Preventive Care</div><h2 data-i18n="healthPackages">Health Checkup Packages</h2></div><p data-i18n="samplePricing">Sample package prices in BDT. Confirm with the hospital before purchase.</p></div><div class="package-grid" id="package-grid"></div></div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container faq-layout"><div class="section-copy reveal"><div class="section-kicker" data-i18n="faq">FAQ</div><h2 data-i18n="commonQuestions">Common Questions</h2><p data-i18n="faqText">Find quick answers about appointments, visits and hospital services.</p></div><div class="accordion" id="faq-list"></div></div>
+    </section>
+
+    <section class="section section-soft" id="contact">
+      <div class="container"><div class="section-heading reveal"><div><div class="section-kicker" data-i18n="contactUs">Contact Us</div><h2 data-i18n="contactTitle">We are here to help</h2></div></div><div class="contact-layout"><div class="contact-info reveal">
+        <div class="contact-item"><i class="fa-solid fa-location-dot"></i><div><small data-i18n="address">Address</small><strong>123 Healthcare Avenue, Dhaka, Bangladesh</strong></div></div>
+        <div class="contact-item"><i class="fa-solid fa-phone"></i><div><small data-i18n="phone">Phone</small><strong>+880 9600-112233</strong></div></div>
+        <div class="contact-item"><i class="fa-solid fa-envelope"></i><div><small data-i18n="emailAddress">Email</small><strong>hello@skycare.example</strong></div></div>
+        <div class="contact-item"><i class="fa-solid fa-truck-medical"></i><div><small data-i18n="emergency">Emergency</small><strong>+880 9600-911911</strong></div></div>
+        <div class="map-placeholder"><i class="fa-solid fa-map-location-dot"></i><span data-i18n="mapPlaceholder">Map integration area</span></div>
+      </div>
+      <form class="contact-form reveal" id="contact-form" novalidate><div class="form-grid"><label><span data-i18n="yourName">Your Name *</span><input name="name" required></label><label><span data-i18n="emailAddress">Email Address *</span><input name="email" required type="email"></label><label class="full"><span data-i18n="subject">Subject *</span><input name="subject" required></label><label class="full"><span data-i18n="message">Message *</span><textarea name="message" required rows="5"></textarea></label></div><button class="btn btn-primary" type="submit" data-i18n="sendMessage">Send Message</button></form></div></div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container newsletter-layout"><div><div class="section-kicker light" data-i18n="newsletter">Newsletter</div><h2 data-i18n="newsletterTitle">Health updates in your inbox</h2></div><form id="newsletter-form" novalidate><label class="sr-only" for="newsletter-email" data-i18n="emailAddress">Email Address</label><input id="newsletter-email" type="email" required placeholder="Email address"><button class="btn" type="submit" data-i18n="subscribe">Subscribe</button></form></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="#home"><span class="brand-icon"><i class="fa-solid fa-cross"></i></span><span><strong>SkyCare</strong><small data-i18n="brandTag">Hospital & Healthcare</small></span></a><p data-i18n="footerIntro">A fictional healthcare organization concept for modern, coordinated and accessible hospital services.</p><div class="social-links"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></div></div>
+      <div><h3 data-i18n="quickLinks">Quick Links</h3><a href="#about" data-i18n="about">About Us</a><a href="#doctors" data-i18n="doctors">Doctors</a><a href="#appointment" data-i18n="appointment">Appointment</a><a href="#blog" data-i18n="healthJournal">Health Journal</a></div>
+      <div><h3 data-i18n="departments">Departments</h3><a href="#departments">Cardiology</a><a href="#departments">Neurology</a><a href="#departments">Orthopedics</a><a href="#departments">Pediatrics</a></div>
+      <div><h3 data-i18n="contact">Contact</h3><p>Dhaka, Bangladesh</p><p>+880 9600-112233</p><p>hello@skycare.example</p></div>
+    </div>
+    <div class="container footer-bottom"><p>© <span id="year"></span> SkyCare. <span data-i18n="rightsReserved">All rights reserved.</span></p><div><a href="#" data-i18n="privacy">Privacy Policy</a><a href="#" data-i18n="terms">Terms & Conditions</a></div></div>
+  </footer>
+
+  <a class="floating whatsapp" href="https://wa.me/8809600112233" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <a class="floating emergency" href="tel:+8809600911911" aria-label="Emergency call"><i class="fa-solid fa-phone-volume"></i><span data-i18n="emergency">Emergency</span></a>
+  <button class="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+
+  <dialog class="modal doctor-modal" id="doctor-modal"><button class="modal-close" type="button" aria-label="Close profile"><i class="fa-solid fa-xmark"></i></button><div id="doctor-modal-content"></div></dialog>
+  <dialog class="modal appointment-modal" id="appointment-modal"><button class="modal-close" type="button" aria-label="Close confirmation"><i class="fa-solid fa-xmark"></i></button><div id="appointment-modal-content"></div></dialog>
+  <dialog class="modal article-modal" id="article-modal"><button class="modal-close" type="button" aria-label="Close article"><i class="fa-solid fa-xmark"></i></button><div id="article-modal-content"></div></dialog>
+  <dialog class="modal lightbox" id="lightbox"><button class="modal-close" type="button" aria-label="Close image"><i class="fa-solid fa-xmark"></i></button><button class="lightbox-prev" type="button" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button><img id="lightbox-image" alt=""><button class="lightbox-next" type="button" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button></dialog>
+</body>
+</html>
